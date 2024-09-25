@@ -1,0 +1,3 @@
+Welcome to the Combobulate wiki!
+
+Visit `Adding a new Language </new-language>`__ for information on adding a new language.
