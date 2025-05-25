@@ -84,7 +84,7 @@ Yeah, well, we can't.
 
 To work around this, the ``node-types.json`` file is parsed by the ``build-relationships.py`` and ``sources.ini`` file in Combobulate's repo.
 
-A bunch of node information, including parental relationships between nodes, is extracted and a ``combobulate-rules.el`` file is generated with all the grammars known to Combobulate and ``build-relationship.py`` in ``sources.ini``.
+A bunch of node information, including parental relationships between nodes, is extracted and a ``combobulate-rules.el`` file is generated with all the grammars known to Combobulate and ``build-relationships.py`` in ``sources.ini``.
 
 This information is very important and Combobulate cannot function without it. The query builder (``C-c o B q``) uses it for syntax highlighting and code completion; and the procedure system uses it to match node types.
 
